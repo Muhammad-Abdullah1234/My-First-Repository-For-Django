@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang = "en"> 
+<head>
+    <meta charset = "UTF-8">
+    <title>First Web App</title>
+</head>
+<body>
+     <a href = "{% url 'home' %}">Home</a>
+    <h1>Result Page</h1>
+
+    {% comment %} <p>Name of users is: {{name}}</p>
+    <p>Age of users is: {{age}}</p>
+    <p>{{message}}</p> {% endcomment %}
+    <p><b>Article:</b> {{article}}</p>
+    <b><p>Words in the article are: {{word_count}}</p></b>
+    
+    <h2>Total count of words:</h2>
+    <p>Count of word: {{sorted_dict}}</p>
+
+    <h3>Total count:</h3>
+    {% for word, num in sorted_dict%}
+    <h5>Word:</h5>
+     {{word}}
+    <h5>Count:</h5>
+    {{num}}
+    {% endfor %}
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang = "en"> 
+<head>
+    <meta charset = "UTF-8">
+    <title>First Web App</title>
+</head>
+<body>
+<a href = "{% url 'result' %}">Result</a>
+
+    <h1>Home page</h1>
+
+    {% csrf_token %}
+    <form action = "{% url 'result' %}">
+
+        {% comment %} <label>Enter your name: </label>
+            <input type = "text" name = "username"></br></br>
+        <label>Enter your age: </label>
+            &nbsp&nbsp&nbsp<input type = "text" name = "userage"></br></br> {% endcomment %}
+
+
+  <textarea cols = "60" rows="10" name = 'article'></textarea><br><br>
+<input type = "submit" value = "Submit">
+    </form>
+</body>
+</html>
